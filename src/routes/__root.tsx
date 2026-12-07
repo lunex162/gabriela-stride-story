@@ -117,6 +117,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: "Gabriela Gajanová",
+          url: "https://gajanova.sk/",
+          inLanguage: ["sk", "en"],
+          creator: { "@type": "Organization", name: "Callora s.r.o.", url: "https://www.callora.sk/" },
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
           "@type": "Person",
           additionalType: "https://schema.org/Athlete",
           name: "Gabriela Gajanová",
